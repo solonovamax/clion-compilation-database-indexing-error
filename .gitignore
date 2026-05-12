@@ -1,0 +1,9 @@
+build/
+log/
+install/
+.idea/
+.direnv/
+.envrc
+flake.nix
+nix
+result
